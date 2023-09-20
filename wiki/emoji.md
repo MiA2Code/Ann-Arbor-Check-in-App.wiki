@@ -20,8 +20,8 @@ This specification requires to use single code point. This page is carefully gen
 
 | Emoji                     | Code    | MD code                  | Meaning     |
 | ------------------------- | ------- | ------------------------ | ----------- |
-| :bug:                     | U+1F41B | \:bug\:                   | Fixing      |
-| :sparkles:                | U+2728  | \:sparkles               | Feature     |
+| :bug:                     | U+1F41B | :bug:                   | Fixing      |
+| :sparkles:                | U+2728  | \:sparkles:               | Feature     |
 | :building_construction:\* | U+1F3D7 | \:building_construction: | Refactoring |
 | :fire:                    | U+1F525 | \:fire:                  | Removal     |
 
@@ -38,7 +38,7 @@ Typically, for a repository that hosts a product, the content is the source of t
 
 | Emoji                 | Code    | MD code                | Meaning        |
 | --------------------- | ------- | ---------------------- | -------------- |
-| :construction_worker: | U+1F477 | \:construction_worker: | Infrastructure |
+| :construction_worker: | U+1F477 | :construction_worker: | Infrastructure |
 | :white_check_mark:    | U+2705  | \:white_check_mark:    | Test case      |
 | :wrench:              | U+1F527 | \:wrench:              | Configuration  |
 | :memo:                | U+1F4DD | \:memo:                | Documentation  |
