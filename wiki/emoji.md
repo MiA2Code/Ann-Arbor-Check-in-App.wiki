@@ -18,12 +18,12 @@ This specification requires to use single code point. This page is carefully gen
 
 ### content:
 
-| Emoji                     | Code    | MD code                  | Meaning     |
-| ------------------------- | ------- | ------------------------ | ----------- |
-| :bug:                     | U+1F41B | \:bug:                   | Fixing      |
-| :sparkles:                | U+2728  | \:sparkles               | Feature     |
-| :building_construction:\* | U+1F3D7 | \:building_construction: | Refactoring |
-| :fire:                    | U+1F525 | \:fire:                  | Removal     |
+| Emoji                     | Code    | MD code                   | Meaning     |
+| ------------------------- | ------- | ------------------------- | ----------- |
+| :bug:                     | U+1F41B | `:bug:`                   | Fixing      |
+| :sparkles:                | U+2728  | `:sparkles:`              | Feature     |
+| :building_construction:\* | U+1F3D7 | `:building_construction:` | Refactoring |
+| :fire:                    | U+1F525 | `:fire:`                  | Removal     |
 
 The content is the most significant part of a repository.
 
@@ -36,12 +36,12 @@ Typically, for a repository that hosts a product, the content is the source of t
 
 ### Meta
 
-| Emoji                 | Code    | MD code                | Meaning        |
-| --------------------- | ------- | ---------------------- | -------------- |
-| :construction_worker: | U+1F477 | \:construction_worker: | Infrastructure |
-| :white_check_mark:    | U+2705  | \:white_check_mark:    | Test case      |
-| :wrench:              | U+1F527 | \:wrench:              | Configuration  |
-| :memo:                | U+1F4DD | \:memo:                | Documentation  |
+| Emoji                 | Code    | MD code                 | Meaning        |
+| --------------------- | ------- | ----------------------- | -------------- |
+| :construction_worker: | U+1F477 | `:construction_worker:` | Infrastructure |
+| :white_check_mark:    | U+2705  | `:white_check_mark:`    | Test case      |
+| :wrench:              | U+1F527 | `:wrench:`              | Configuration  |
+| :memo:                | U+1F4DD | `:memo:`                | Documentation  |
 
 Other parts of a repository are meta (the things about the repository itself).
 
@@ -58,11 +58,11 @@ The concrete definition depends on your project.
 
 Emojis except the approved are not allowed in commit messages of the mainline, but are useful in communications. This section is a recommendation about their usage. It can be regarded as a complement to [gitmoji](https://gitmoji.dev/).
 
-| Emoji       | Code    | MD code      | Meaning         |
-| ----------- | ------- | ------------ | --------------- |
-| :zap:       | U+26A1  | \:zap:       | Performance     |
-| :art:       | U+1F3A8 | \:art:       | Formatting      |
-| :boom:      | U+1F4A5 | \:boom:      | Breaking change |
-| :test_tube: | U+1F9EA | \:test_tube: | Experiment      |
+| Emoji       | Code    | MD code       | Meaning         |
+| ----------- | ------- | ------------- | --------------- |
+| :zap:       | U+26A1  | `:zap:`       | Performance     |
+| :art:       | U+1F3A8 | `:art:`       | Formatting      |
+| :boom:      | U+1F4A5 | `:boom:`      | Breaking change |
+| :test_tube: | U+1F9EA | `:test_tube:` | Experiment      |
 
 ---
