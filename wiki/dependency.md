@@ -21,6 +21,7 @@
 | prettier     | An opinionated code formatter that helps maintain consistent code style.              |
 | webpack      | A popular bundler for JavaScript and other assets.                                    |
 | serve        |                                                                                       |
+| gitmoji-cli  |                                                                                       |
 
 #### NPM Scripts Usage
 
