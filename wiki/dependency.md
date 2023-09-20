@@ -20,3 +20,38 @@
 | jest         | A JavaScript testing framework for writing unit and integration tests.                |
 | prettier     | An opinionated code formatter that helps maintain consistent code style.              |
 | webpack      | A popular bundler for JavaScript and other assets.                                    |
+| serve        |                                                                                       |
+
+#### NPM Scripts Usage
+
+```
+> npm install
+```
+
+```
+> npm run start:dev
+```
+
+```
+> npm run start:prod
+```
+
+```
+> npm run lint
+```
+
+```
+> npm run lint:fix
+```
+
+```
+> npx reinstall
+```
+
+```
+> npx serve
+```
+
+```
+> npx serve
+```
