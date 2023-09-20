@@ -20,7 +20,7 @@ This specification requires to use single code point. This page is carefully gen
 
 | Emoji                     | Code    | MD code                  | Meaning     |
 | ------------------------- | ------- | ------------------------ | ----------- |
-| :bug:                     | U+1F41B | \:bug:                   | Fixing      |
+| :bug:                     | U+1F41B | \:bug\:                   | Fixing      |
 | :sparkles:                | U+2728  | \:sparkles               | Feature     |
 | :building_construction:\* | U+1F3D7 | \:building_construction: | Refactoring |
 | :fire:                    | U+1F525 | \:fire:                  | Removal     |
